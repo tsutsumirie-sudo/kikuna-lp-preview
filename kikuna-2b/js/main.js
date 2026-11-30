@@ -5,7 +5,7 @@
   var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   /* ---------------------------------------------------------
-     1. FV：写真のスライドショー（4枚 × 8秒。1.6秒かけて重ねて切り替える）
+     1. FV：写真のスライドショー（4枚 × 2.5秒。1.6秒かけて重ねて切り替える。2026-11-30 に8秒→2.5秒）
         写真は画面より大きく置き、横や縦へゆっくり動かす（ズームだけでなく、横にスライドする視点で広さを見せる）。
         動きは index.html の data-over / data-fx→data-tx / data-fy→data-ty で指定（0＝左端・上端、1＝右端・下端）
         ※CSSアニメだけで切り替えていたとき、ブラウザによっては全部透明のままになることがあったため、JSで切り替える。
@@ -15,7 +15,7 @@
   if (fv) {
     var slides = Array.prototype.slice.call(fv.querySelectorAll('.fv__slide'));
     var bars = Array.prototype.slice.call(document.querySelectorAll('.fv__bar'));
-    var SHOW = 8000, FADE = 1600, idx = 0, zTop = 1, fvTimer;
+    var SHOW = 2500, FADE = 1600, idx = 0, zTop = 1, fvTimer;
     var isWide = function () { return window.matchMedia('(min-width: 768px)').matches; };
 
     // 写真の大きさ・動く位置を決める（写真が読み込まれていないときは false）
@@ -81,8 +81,8 @@
       show(0);
       fvTimer = setTimeout(tick, SHOW);
     });
-    // 2〜4枚目は、ページの読み込みが終わって約3秒後に読み込む（最初に4枚を同時に読むと1枚目の表示が遅れるため。
-    // コピーが出終わる約3秒より後にして、PageSpeed の LCP（＝コピーが出る時間）の見積もりに写真が入らないようにする。最初の切り替えは8秒後なので間に合う）。
+    // 2〜4枚目は、ページの読み込みが終わって約1秒後に読み込む（最初に4枚を同時に読むと1枚目の表示が遅れるため。
+    // 切り替えを2.5秒にしたので、最初の切り替えに間に合うよう3秒→1秒に。読み込みが間に合わないときは、切り替えを写真が届くまで待つ）。
     // index.html では data-src / data-srcset にしてある。切り替わる瞬間に暗くならないよう、読み込んだら先に展開しておく
     var restLoaded = false;
     function loadRest() {
@@ -96,7 +96,7 @@
         if (im.decode) im.decode().catch(function () {});
       });
     }
-    var REST_DELAY = 3000;
+    var REST_DELAY = 1000;
     if (document.readyState === 'complete') setTimeout(loadRest, REST_DELAY);
     else window.addEventListener('load', function () { setTimeout(loadRest, REST_DELAY); });
     // 画面の幅が変わったら大きさを計算し直す（高さだけの変化＝スマホのバーの出入りでは動かさない）

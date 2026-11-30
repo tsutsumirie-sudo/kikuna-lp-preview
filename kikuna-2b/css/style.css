@@ -88,7 +88,7 @@ a{ color:inherit; text-decoration:none; }
   background:var(--c-ink);
 }
 
-/* --- 写真のスライドショー（js/main.js が切り替える。4枚 × 8秒、重ねて切り替える）---
+/* --- 写真のスライドショー（js/main.js が切り替える。4枚 × 2.5秒、重ねて切り替える）---
    ・写真は画面より大きく置いて、横や縦へゆっくり動かす（ズームだけでなく、横にスライドする視点にして広さを見せる）
    ・JSが動かなくても1枚目は見えるように、1枚目は最初から表示（is-on）にしてある */
 .fv__slides{ position:absolute; inset:0; z-index:0; overflow:hidden; isolation:isolate; }   /* 写真の重ね順（JSが z-index を増やす）が、コピー・枠より上に出ないように */
@@ -187,7 +187,7 @@ a{ color:inherit; text-decoration:none; }
   transform-origin:left center;
   transform:scaleX(0);
 }
-.fv__bar.is-on::after{ animation:fvBar 8s linear forwards; }
+.fv__bar.is-on::after{ animation:fvBar 2.5s linear forwards; }   /* js/main.js の SHOW（写真1枚の表示時間）と合わせる */
 @keyframes fvBar{ from{ transform:scaleX(0); } to{ transform:scaleX(1); } }
 
 /* 「横浜市菊名／完成見学会 開催中」の金の枠（左上。ロゴの左端にそろえる。枠の中の上下の空きは同じ） */
