@@ -762,7 +762,7 @@ br.sp, br.sp-br{ display:inline; }
 .plan__reserve{ margin-top:3.2rem; }
 .room--solo .room__body{ padding-top:0; }
 .room--pair .pair__row{ grid-template-columns:minmax(0,1fr) 36%; gap:1.4rem; }
-.room--pair .pair__thumb img{ aspect-ratio:3 / 4; }
+.room--pair .pair__thumb img{ aspect-ratio:4 / 5; }   /* 乾太くんの正面の左右のすき間をそろえるため 3:4 → 4:5（2026-11-30） */
 .room--pair .pair__main .pair__spec{ flex-wrap:wrap; gap:.8rem 2rem; }
 @media (min-width:768px){
   .plan__reserve{ margin-top:48px; }
