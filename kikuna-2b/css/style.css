@@ -313,7 +313,7 @@ a{ color:inherit; text-decoration:none; }
 /* 4・5 は明るいアイボリーの背景（濃い色のFV〜予約ボタンとの切り替え） */
 .plan,
 .gal{ color:#2b2722; background:var(--c-ivory); }
-.plan + .gal{ margin-top:-1px; border-top:1px solid var(--c-ivory); }   /* 境目が小数の位置になっても下地の黒い線が出ないように */
+.gal + .plan{ margin-top:-1px; border-top:1px solid var(--c-ivory); }   /* 境目が小数の位置になっても下地の黒い線が出ないように（2026-11-30 ギャラリーを間取りの上へ移したので順番を入れ替え） */
 
 /* =========================================================
    4. 間取り（3枚とも同じ縮尺：画像の幅＝元の幅 × 共通の倍率）
@@ -434,7 +434,7 @@ a{ color:inherit; text-decoration:none; }
 /* =========================================================
    5. ギャラリー（美しが丘LPと同じ大きさ：1枚が画面幅の84%・3:2、となりの写真が少し見える）
    ========================================================= */
-.gal{ padding:2.4rem 0 7.2rem; }
+.gal{ padding:7.2rem 0 1.2rem; }   /* 2026-11-30 予約ボタン（黒）の下・間取りの上へ移したので、上を広く・下（間取りとの間）を狭く */
 .gal .sec-head{ padding:0 2rem; }
 .gal__lead{
   margin-top:2rem; padding:0 2rem;
@@ -638,7 +638,7 @@ a{ color:inherit; text-decoration:none; }
   .zoom__close::before, .zoom__close::after{ width:22px; margin-left:-11px; }
 
   /* ギャラリー：美しが丘LPと同じく最大1200pxの列の84%（1008px） */
-  .gal{ padding:30px 0 120px; }
+  .gal{ padding:120px 0 0; }
   .gal__lead{ margin-top:26px; font-size:16px; }
   .gal__lead-sub{ margin-top:10px; font-size:12px; }
   .gal__slider{ max-width:1200px; margin:48px auto 0; }
