@@ -225,6 +225,26 @@ a{ color:inherit; text-decoration:none; }
   color:var(--c-text);
 }
 .intro__gold{ color:var(--c-gold); }
+/* コピーの下の物件の数字（4つ。スマホでも横一列）2026-12-03 */
+.inums{
+  display:grid; grid-template-columns:repeat(4, minmax(0, 1fr));
+  max-width:36rem; margin:3.6rem auto 0;
+  border-top:1px solid rgba(205,181,133,.45); border-left:1px solid rgba(205,181,133,.45);
+}
+.inum{
+  display:flex; flex-direction:column; justify-content:center;
+  padding:1.5rem .2rem 2.3rem;       /* 「約43.48坪」が下に飛び出す分の余白を全マス共通で確保 */
+  text-align:center;
+  border-right:1px solid rgba(205,181,133,.45); border-bottom:1px solid rgba(205,181,133,.45);
+}
+.inum dt{ font-size:1.05rem; font-weight:400; line-height:1.4; letter-spacing:.02em; color:var(--c-text); white-space:nowrap; }
+.inum dd{ position:relative; margin:.5rem 0 0; line-height:1.1; color:var(--c-gold); white-space:nowrap; }
+.inum b{ font-family:var(--f-en); font-size:1.85rem; font-weight:500; letter-spacing:0; }
+.inum small{ margin-left:.1rem; font-size:.95rem; }
+.inum__sub{                          /* 坪数だけ数字の下に飛び出させ、項目名と金色の数字は4マスとも横一列に揃える */
+  position:absolute; top:100%; left:0; right:0;
+  margin-top:.35rem; font-size:.95rem; line-height:1.2; color:rgba(244,239,230,.65);
+}
 
 /* =========================================================
    3. 予約ボタン
@@ -603,6 +623,13 @@ a{ color:inherit; text-decoration:none; }
   .intro{ padding:130px 40px 64px; }
   .intro__en{ margin-bottom:30px; font-size:14px; }
   .intro__text{ font-size:26px; line-height:2.1; }
+  .inums{ max-width:760px; margin-top:48px; }
+  .inum{ padding:24px 8px 34px; }
+  .inum dt{ font-size:14px; letter-spacing:.04em; }
+  .inum dd{ margin-top:8px; }
+  .inum b{ font-size:clamp(26px, 2.6vw, 32px); letter-spacing:.02em; }
+  .inum small{ margin-left:3px; font-size:14px; }
+  .inum__sub{ margin-top:5px; font-size:12px; }
 
   .cta{ padding:16px 40px 120px; }
 
