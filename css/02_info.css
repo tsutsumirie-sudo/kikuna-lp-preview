@@ -254,7 +254,7 @@
 }
 
 /* 予約ボタン（2026-12-07 追加：黒い枠の一番下。文字と吹き出しの線は白） */
-.info__reserve{ margin-top:3.2rem; line-height:normal; }
+.info__reserve{ margin:4.8rem 0 1.5rem; line-height:normal; }   /* 上下のあきを最初の1.5倍に（上 3.2→4.8rem、下は枠の余白 3rem＋1.5rem）2026-12-07 */
 @media (min-width:768px){
-  .info__reserve{ margin-top:4rem; }
+  .info__reserve{ margin:6rem 0 2.2rem; }   /* 上 4→6rem、下 4.4→6.6rem */
 }
