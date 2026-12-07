@@ -392,6 +392,15 @@
   color:var(--c-black);
 }
 .thankyou-tel span{ display:block; font-size:1.2rem; }
+/* 電話の欄を線枠で囲む（thanks/ と同じ。2026-11-12） */
+.thankyou-tel{ width:100%; max-width:44rem; margin-left:auto; margin-right:auto; padding:1.8rem 2rem 1.6rem; border:1px solid var(--c-orange); border-radius:.4rem; background:var(--c-white) }
+/* 22周年記念 感謝イベントのバナー（thanks/ と同じ。2026-11-12） */
+.thankyou-event{ width:calc(100% + 1.6rem); max-width:600px; margin:2.8rem -.8rem 0; text-align:center; }
+.thankyou-event-balloon{ position:relative; display:inline-block; margin:0 0 1.6rem; padding:.7rem 1.6rem; border-radius:.4rem; background:var(--c-dark); color:var(--c-white); font-size:max(1.4rem,14px); font-weight:700; line-height:1.6; letter-spacing:.02em; }
+.thankyou-event-balloon::after{ content:""; position:absolute; top:100%; left:50%; transform:translateX(-50%); border:.7rem solid transparent; border-top-color:var(--c-dark); }
+.thankyou-event-link{ display:block; width:100%; transition:opacity .3s ease; }
+@media (hover:hover){ .thankyou-event-link:hover{ opacity:.85; } }
+.thankyou-event-link img{ display:block; width:100%; height:auto; }
 .thankyou-back{
   margin-top:2.8rem;
   padding:1.3rem 2.8rem;

@@ -168,3 +168,9 @@
   .exp-storage__name{ bottom:1.6rem; font-size:1.6rem; }
   .exp-storage__lead{ margin-top:3rem; padding-left:0; font-size:1.7rem; }
 }
+
+/* 予約ボタン（2026-12-07 追加：6 の黒枠の下・白い背景。下の会社紹介の見出しとの間は会社紹介の上の余白） */
+.exp-after{ padding-top:4.8rem; color:var(--c-black); background:var(--c-white); }
+@media (min-width:768px){
+  .exp-after{ padding-top:6.4rem; }
+}

@@ -55,7 +55,7 @@
 
 <!-- CSS：セクションごとのCSS（css/common.css〜form.css の13ファイル）を、表示を速くするため1つにまとめたもの。
      CSSを直したら _tools/build_css.py を実行して作り直す（作業用のセクション別HTMLは今までどおり分かれたCSSを読む） -->
-<link rel="stylesheet" href="css/kikuna.min.css?v=71267257">
+<link rel="stylesheet" href="css/kikuna.min.css?v=9d95bd10">
 </head>
 <body>
 <!--
@@ -226,6 +226,12 @@
           </div>
         </dl>
         <p class="info__kids">※お子さま連れの見学も大歓迎です。</p>
+        <!-- 予約ボタン（2026-12-07 追加：黒い枠の一番下） -->
+        <div class="reserve-cta info__reserve">
+          <p class="cta-head">見学・ご相談すべて無料です</p>
+          <svg class="talk-line" viewBox="0 0 750 40" aria-hidden="true"><path d="M171 11.5H480.5M481 37 500 11.5H577.5" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+          <a class="cta-btn cta-btn--orange" href="#form">完成見学会を予約する</a>
+        </div>
       </div>
     </section>
     <!-- =========================================================
@@ -661,6 +667,14 @@
       </div>
 
     </section>
+    <!-- 予約ボタン（2026-12-07 追加：6 の黒枠の下・白い背景） -->
+    <div class="exp-after">
+      <div class="reserve-cta">
+        <p class="cta-head">見学・ご相談すべて無料です</p>
+        <svg class="talk-line" viewBox="0 0 750 40" aria-hidden="true"><path d="M171 11.5H480.5M481 37 500 11.5H577.5" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        <a class="cta-btn cta-btn--orange" href="#form">完成見学会を予約する</a>
+      </div>
+    </div>
     <!-- =========================================================
          7. プリンシパルホームについて（実績・受賞・設計コンセプト・施工事例・お問い合わせ）
          ========================================================= -->
@@ -934,6 +948,13 @@
         </div>
       </div>
 
+      <!-- 予約ボタン（2026-12-07 追加：見学会情報の黒い枠の下・物件概要の上） -->
+      <div class="reserve-cta details__reserve">
+        <p class="cta-head">見学・ご相談すべて無料です</p>
+        <svg class="talk-line" viewBox="0 0 750 40" aria-hidden="true"><path d="M171 11.5H480.5M481 37 500 11.5H577.5" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        <a class="cta-btn cta-btn--orange" href="#form">完成見学会を予約する</a>
+      </div>
+
       <!-- 物件概要 -->
       <h3 class="details__spec-head">物件概要</h3>
       <dl class="data-table">
@@ -1113,7 +1134,7 @@
         <div class="data-table__row">
           <dt>所在地</dt>
           <dd>
-            <span class="about__office"><b>【本社】</b>〒194-0012<br>東京都町田市金森3丁目23-11<br>TEL：042-706-8386（代表）<br>FAX：042-706-8387</span>
+            <span class="about__office"><b>【本社】</b>〒194-0012<br><a href="https://maps.app.goo.gl/MEjYuYZ5FmELgLDJ6" target="_blank" rel="noopener" aria-label="本社の地図（Googleマップ・別のタブで開きます）" style="text-decoration:underline;text-underline-offset:3px">東京都町田市金森3丁目23-11</a><br>TEL：042-706-8386（代表）<br>FAX：042-706-8387</span>
             <span class="about__office"><b>【横浜支店】</b>〒231-0011<br>横浜市中区太田町4丁目48番地<br>川島ビル5階<br>TEL：045-227-7557（代表）<br>FAX：045-227-7558</span>
             <span class="about__office"><b>【シカゴ支社】</b>Principal Home U.S.A. Inc.,<br>6127 South University Avenue Ste 110B<br>Chicago, IL 60637<br>TEL：312-593-8591</span>
             <span class="about__office"><b>【京都事業推進室】</b>〒612-8445<br>京都府京都市伏見区竹田浄菩提院町195<br><a class="about__link" href="https://re-kyu.jp/" target="_blank" rel="noopener">https://re-kyu.jp/</a></span>
@@ -1202,6 +1223,6 @@
 <script src="js/01_firstview.js?v=711dcab7"></script>
 <script src="js/03_feature.js?v=4f6212d1"></script>
 <script src="js/07_company.js?v=1f8e28ed"></script>
-<script src="js/form.js?v=d9d86ed5"></script>
+<script src="js/form.js?v=9b561892"></script>
 </body>
 </html>
