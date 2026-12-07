@@ -55,7 +55,7 @@
 
 <!-- CSS：セクションごとのCSS（css/common.css〜form.css の13ファイル）を、表示を速くするため1つにまとめたもの。
      CSSを直したら _tools/build_css.py を実行して作り直す（作業用のセクション別HTMLは今までどおり分かれたCSSを読む） -->
-<link rel="stylesheet" href="css/kikuna.min.css?v=b70b219a">
+<link rel="stylesheet" href="css/kikuna.min.css?v=94827335">
 </head>
 <body>
 <!--
@@ -944,14 +944,13 @@
             </div>
           </dl>
           <p class="details__points-note">※土地探し相談：ご予約時にご希望をお聞かせ頂ければ<br>未公開土地情報の提供も可能です</p>
+        <!-- 予約ボタン（2026-12-07 追加：見学会情報の黒い枠の中の一番下。文字と吹き出しの線は白） -->
+        <div class="reserve-cta details__reserve">
+          <p class="cta-head">見学・ご相談すべて無料です</p>
+          <svg class="talk-line" viewBox="0 0 750 40" aria-hidden="true"><path d="M171 11.5H480.5M481 37 500 11.5H577.5" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+          <a class="cta-btn cta-btn--orange" href="#form">完成見学会を予約する</a>
         </div>
-      </div>
-
-      <!-- 予約ボタン（2026-12-07 追加：見学会情報の黒い枠の下・物件概要の上） -->
-      <div class="reserve-cta details__reserve">
-        <p class="cta-head">見学・ご相談すべて無料です</p>
-        <svg class="talk-line" viewBox="0 0 750 40" aria-hidden="true"><path d="M171 11.5H480.5M481 37 500 11.5H577.5" fill="none" stroke="currentColor" stroke-width="2"/></svg>
-        <a class="cta-btn cta-btn--orange" href="#form">完成見学会を予約する</a>
+        </div>
       </div>
 
       <!-- 物件概要 -->
